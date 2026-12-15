@@ -1,0 +1,12 @@
+
+google-genai
+feedparser
+requests
+python-dotenv
+pydantic
+tenacity
+apscheduler
+edge-tts
+moviepy
+pillow
+pytest
